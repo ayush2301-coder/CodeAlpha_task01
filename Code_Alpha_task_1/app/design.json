@@ -1,0 +1,39 @@
+{
+  "project_name": "CredScore AI - Credit Scoring Model Portal",
+  "archetype": "ARCHETYPE 4: SWISS & HIGH-CONTRAST (Authority, Clarity, Truth) for Financial Dashboards",
+  "typography": {
+    "headings": "Cabinet Grotesk, Outfit, sans-serif",
+    "body": "IBM Plex Sans, Inter, sans-serif",
+    "mono": "JetBrains Mono, monospace"
+  },
+  "colors": {
+    "primary": "#0F172A",
+    "accent": "#2563EB",
+    "success": "#059669",
+    "warning": "#D97706",
+    "danger": "#DC2626",
+    "background": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "border": "#E2E8F0"
+  },
+  "visual_enhancers": {
+    "borders": "1px solid #E2E8F0",
+    "radius": "8px",
+    "shadows": "0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)"
+  },
+  "component_path": "/app/frontend/src/components/",
+  "image_urls": [
+    {
+      "category": "dashboard_hero",
+      "url": "https://images.unsplash.com/photo-1563986768711-b3bde3dc821e?q=85&w=1200&auto=format&fit=crop",
+      "description": "Financial analytics workstation screen"
+    }
+  ],
+  "instructions_to_main_agent": "Build a robust financial portal with a professional dashboard style for credit scoring. Implement CSV dataset upload, Logistic Regression model training, live evaluation metrics (Precision, Recall, F1-Score, ROC-AUC), interactive prediction form with explainability, and history tracking. Use Tailwind CSS with sharp cards, dense data tables, and high contrast for financial analysts.",
+  "universal_guidelines_for_main_agent": [
+    "Ensure all interactive and key informational elements include a `data-testid` attribute.",
+    "Do not use complete transparent background in headers or overlays.",
+    "Use JetBrains Mono or IBM Plex Sans for numbers and technical metrics.",
+    "Ensure high contrast and WCAG AA compliance."
+  ]
+}
